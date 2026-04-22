@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of all Copilots",
+    "nameWithOwner": "microsoft/hve-core",
+    "stargazerCount": 993,
+    "updatedAt": "2026-04-22T20:20:03Z",
+    "url": "https://github.com/microsoft/hve-core"
+  },
+  "issues": [
+    {
+      "number": 1420,
+      "title": "Autopilot mode in VS Code auto\u2011executes first handoff (/compact) \u2192 infinite loop in hve-core custom agents",
+      "url": "https://github.com/microsoft/hve-core/issues/1420"
+    },
+    {
+      "number": 1417,
+      "title": "feat(skills): add tts-voiceover skill for Azure Speech SDK voice-over generation",
+      "url": "https://github.com/microsoft/hve-core/issues/1417"
+    },
+    {
+      "number": 1414,
+      "title": "docs: update collections overview table with current artifact counts",
+      "url": "https://github.com/microsoft/hve-core/issues/1414"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 1421,
+      "title": "fix(workflows): close fork-PR/workflow-file-PR secret-strip gap and normalize upload-artifact version",
+      "url": "https://github.com/microsoft/hve-core/pull/1421"
+    },
+    {
+      "number": 1419,
+      "title": "Moving synthetic data prompt to hve-core",
+      "url": "https://github.com/microsoft/hve-core/pull/1419"
+    },
+    {
+      "number": 1418,
+      "title": "feat(skills): add github-security code-scanning skill",
+      "url": "https://github.com/microsoft/hve-core/pull/1418"
+    }
+  ]
+}
